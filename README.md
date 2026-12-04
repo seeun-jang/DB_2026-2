@@ -23,7 +23,7 @@
 | `한빛마트_(E-R)다이어그램 그림.png` | 한빛마트 E-R 다이어그램 |
 | `한빛제과_(E-R)다이어그램 (1).drawio` | 한빛제과 E-R 다이어그램 (draw.io 원본) |
 | `E-R Diagram.png` · `Relational Schema.png` | LOOP AI 데이터베이스 E-R 다이어그램과 릴레이션 스키마 |
-| `LOOP_AI_데이터베이스실무_설계보고서_2601110299_장세은.pdf` | LOOP AI 데이터베이스 설계 보고서 |
+| `LOOP_AI_데이터베이스실무_설계보고서_장세은.pdf` | LOOP AI 데이터베이스 설계 보고서 |
 
 <p align="center">
   <img src="E-R%20Diagram.png" alt="LOOP AI E-R 다이어그램" width="49%">
